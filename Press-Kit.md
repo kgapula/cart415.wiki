@@ -18,7 +18,7 @@ For this intervention, I was interested in introducing a twist into the TANKS! g
 * Multi-player
 * Custom level
 * Uses lighting as a friend and a foe
-* Gives positioning a bigger importance
+* Invites players to be mindful of their positioning
 
 # Videos: 
 at least one of: a short trailer for the game or a gameplay video (ideally both)
