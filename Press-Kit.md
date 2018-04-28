@@ -1,17 +1,24 @@
 # This page is under construction!
 
-# Collection title
-# Basic factsheet: 
-developer information (name, website), release date, available platforms with download links, price
+# TANKS As...
+**TANKS As...** is a collection of experimental games made by me, where each entry explores a certain aspect of the Unity game engine, while using the TANKS! game as a base. 
 
-# Description: 
-describe your games clearly but in a way that makes them sound appealing to the reader
+The games in this collection explore: 
+* Lights/Camera
+* Sound
+* 3D Objects
 
-# History: 
-describe the genesis and development process on your games
+# Sneak ATTANK!: Lights and Camera Intervention
+**Sneak ATTANK!** is a two-player game that aims to give the game environment some importance by making shadows the main safe space in the scene, while venturing in areas in direct sunlight will cause the tank health to drain. Players must use shadows and structures to their advantage.
 
-# Features: 
-create a feature list of the most important elements present in each of your games
+**History**: 
+For this intervention, I was interested in introducing a twist into the TANKS! game by giving **lighting** the power to drain _and_ heal players at the same time. Since this behavior is calculated in accordance to sun and shadows, I wanted players to be mindful of their positioning on the stage. In this sense, it is almost like players are fighting 2-vs-2 instead of 1-on-1. I also found that the level design from the original TANKS! tutorial was on the bland side, so I tried my hand at designing a level with this project.  
+
+**Features**: 
+* Multi-player
+* Custom level
+* Uses lighting as a friend and a foe
+* Gives positioning a bigger importance
 
 # Videos: 
 at least one of: a short trailer for the game or a gameplay video (ideally both)
