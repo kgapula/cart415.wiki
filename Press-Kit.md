@@ -8,6 +8,9 @@ The games in this collection explore:
 * Sound
 * 3D Objects
 
+# Videos: 
+Trailer coming soon!
+
 # Sneak ATTANK!: Lights and Camera Intervention
 **Sneak ATTANK!** is a two-player game that aims to give the game environment some importance by making shadows the main safe space in the scene, while venturing in areas in direct sunlight will cause the tank health to drain. Players must use shadows and structures to their advantage.
 
@@ -19,21 +22,25 @@ For this intervention, I was interested in introducing a twist into the TANKS! g
 * Custom level
 * Uses lighting as a friend and a foe
 * Invites players to be mindful of their positioning
-
-# Videos: 
-at least one of: a short trailer for the game or a gameplay video (ideally both)
+* Spooky-playful aesthetic!
 
 # Screenshots: 
 3-6 screenshots per game that make it look as interesting as possible
 
 # Additional links: 
-provide links to key references that will help the reader understand your games better
+* [Persona 5: Dungeon Infiltration](https://youtu.be/uoUxIwd8s7w?t=10m36s), inspiration for the Lights Project
+* [Freeze Dance](https://www.youtube.com/watch?v=2UcZWXvgMZE), key inspiration for the Sound Project
+* [Super Mario Maker](http://supermariomaker.nintendo.com/), inspiration for the 3D Objects Project
 
 # About the developer: 
-provide a short description of yourself and your relationship to game development
+Hi, welcome to my first solo video game release! I am currently a third year undergraduate student at Concordia University and a beginner at using the Unity Game Engine!
+This project was done in the **CART415: Game Studio I** course at Concordia University.
 
 # Credits: 
-provide credits for the games
+IconsDB, Freepik (UI visual elements)
+Alpharad, djgriffin @ Freesound, Nintendo (Audio Content)
+Unity Reference
+Unity Community Forum
 
 # Contact: 
-provide contact information (I often use my.email+press@myhost.com so that I can filter messages - everything after the + is ignored in terms of actual email routing)
+[My profile on itch.io](https://valiantlucian.itch.io/)
