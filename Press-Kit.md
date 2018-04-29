@@ -37,10 +37,10 @@ Hi, welcome to my first solo video game release! I am currently a third year und
 This project was done in the **CART415: Game Studio I** course at Concordia University.
 
 # Credits: 
-IconsDB, Freepik (UI visual elements)
-Alpharad, djgriffin @ Freesound, Nintendo (Audio Content)
-Unity Reference
-Unity Community Forum
+* IconsDB, Freepik (UI visual elements)
+* Alpharad, djgriffin @ Freesound, Nintendo (Audio Content)
+* Unity Reference
+* Unity Community Forum
 
 # Contact: 
 [My profile on itch.io](https://valiantlucian.itch.io/)
