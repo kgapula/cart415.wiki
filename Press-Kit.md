@@ -25,8 +25,6 @@ For this intervention, I was interested in introducing a twist into the TANKS! g
 * Invites players to be mindful of their positioning
 * Spooky-playful aesthetic!
 
-# Screenshots: 
-3-6 screenshots per game that make it look as interesting as possible
 
 # Freeze TANKS!: Sound Intervention
 ​**Freeze TANKS!** is a single-player game. It is a cross between musical chairs, an obstacle course, freeze dance and of course, TANKS! When the music is on, the player is allowed to move freely across the board. As soon as it stops, standing on a red tile will reduce the tank's health, while green tiles will keep it safe. There are also invisible walls that only appear when they are touched by the tank, which makes for an added challenge.
