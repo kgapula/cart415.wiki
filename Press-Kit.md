@@ -10,7 +10,7 @@ The games in this collection explore:
 [YouTube](https://youtu.be/faX7HNvKg1E)
 
 # Screenshots:
-![View on itch.io](https://valiantlucian.itch.io/tanks-as) 
+[View on itch.io](https://valiantlucian.itch.io/tanks-as) 
 
 # Sneak ATTANK!: Lights and Camera Intervention
 **Sneak ATTANK!** is a two-player game that aims to give the game environment some importance by making shadows the main safe space in the scene, while venturing in areas in direct sunlight will cause the tank health to drain. Players must use shadows and structures to their advantage.
