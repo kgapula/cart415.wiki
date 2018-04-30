@@ -1,5 +1,3 @@
-# This page is under construction!
-
 # TANKS As...
 **TANKS As...** is a collection of experimental games made by me, where each entry explores a certain aspect of the Unity game engine, while using the TANKS! game as a base. 
 
