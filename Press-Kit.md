@@ -67,3 +67,9 @@ This project was done in the **CART415: Game Studio I** course at Concordia Univ
 
 # Contact: 
 [My profile on itch.io](https://valiantlucian.itch.io/)
+
+# Summary of Final Project:
+* [Final Project Release](https://valiantlucian.itch.io/tanks-as)
+* [Final Presentation](https://drive.google.com/open?id=1Kp0j2U3VPlL1RjtpVAOOcpiTbIDc45_t761U3vCK_nA)
+* [Press Kit](https://github.com/kgapula/cart415/wiki/Press-Kit)
+* [Process Journal](https://docs.google.com/document/d/17e-25ZLBiWMd90uTaavutEeTYZBa3MquM-3d7EKn4no/edit?usp=sharing)
